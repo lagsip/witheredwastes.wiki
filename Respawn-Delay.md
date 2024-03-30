@@ -1,6 +1,6 @@
 *#Respawn Delay*
 ***
-Players are innately immortal beings. We cannot fully die. A player's gear and body may break, burn, or crumble to dust in the face of a cactus, but their soul never dies. It lives on. And on. And on. Or so has it been...  
+> Players are innately immortal beings. We cannot fully die. A player's gear and body may break, burn, or crumble to dust in the face of a cactus, but their soul never dies. It lives on. And on. And on. Or so has it been...  
 Now though, something has changed. A player's soul might still come back, but it struggles more and more to do so with everytime they die. It seems as though the lingering wither affects even the soul. Yet there is a way to fight it
 ***
 #Delaying the respawn  
