@@ -14,10 +14,10 @@ Tasks you can perform are:
 <li>Defending against Raids</li>
 <li>Enchanting Items</li>
 <li>Fishing</li>
-<li>Kill Mobs</li>
-<li>Kill Raid Captains</li>
-<li>Tame Animals</li>
-<li>Trade with villagers</li>
+<li>Killing Mobs</li>
+<li>Killing Raid Captains</li>
+<li>Taming Animals</li>
+<li>Trading with villagers</li>
 <a/><br>
 The amount of XP you recieve is influenced by multiple factors:  
 <ol>
