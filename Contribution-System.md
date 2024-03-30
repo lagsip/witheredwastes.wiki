@@ -18,8 +18,8 @@ Every time after reaching a certain amount of contribution points, effects will 
 There are a total of four tiers of effects that can be unlocked, higher tiers stacking with lower tiers.
 1. Jump Boost
 2. Haste & Strength
-3. Regeneration & Saturation
-4. Resistance
+3. Regeneration
+4. Resistance & Saturation
 ***
 ***
 #Settings  
