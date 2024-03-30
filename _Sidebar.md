@@ -1,3 +1,4 @@
+<a href="https://github.com/lagsip/witheredwastes/wiki">Home</a>
 <ul>
   <li><a href="https://github.com/lagsip/witheredwastes/wiki/Wasteland">Wasteland</a></li>
   <li><a href="https://github.com/lagsip/witheredwastes/wiki/Enhanced-Mobs">Enhanced Mobs</a></li>
