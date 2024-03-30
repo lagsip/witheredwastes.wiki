@@ -1,6 +1,6 @@
 *##Enhanced Mobs*  
 ***
-As you delve further and further into the contaminated overworld, away from your warm and safe home, you will notice how enemies have grown more fierce, stronger, faster. It seems as though they have evolved, adapting to the increasingly harsh environment. 
+> As you delve further and further into the contaminated overworld, away from your warm and safe home, you will notice how enemies have grown more fierce, stronger, faster. It seems as though they have evolved, adapting to the increasingly harsh environment. 
 ***
 #Growing stronger  
 The further away from spawn, the stronger any mobs will become. Out of the X and Z coordinates of a spawning mob, the bigger absolute value divided by the double distance (default 8192, can be changed in the settings) will present the percent increase of the mobs stats. Those being
