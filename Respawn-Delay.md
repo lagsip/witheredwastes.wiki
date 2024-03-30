@@ -11,7 +11,7 @@ Everytime a player dies, their deathscore will increase by one. After every deat
 There is a way around this though. Everytime you die, you will not just be held in spectator mode, but at your deathposition will remain a skull, representing your soul. While you are dead, your soul can be collected by other players, which will immediately respawn you and remove 8 (default) from your deathscore (Note: This doesn't affect you statistics)
 ***
 ***
-#Settings
+#Settings  
 There are two values you can modify:
 * Ticks per death  
 are the amount of ticks your respawn will be delayed for every death
