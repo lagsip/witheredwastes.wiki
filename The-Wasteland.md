@@ -1,6 +1,6 @@
 *## The Wasteland*
 ***
-The overworld has become a dangerous place. Wither is radiating from every corner of the world, contaminating every bit of land. Only the Wither Doctor is capable of pushing back the sickening effects those contaminated lands have on your body.
+> The overworld has become a dangerous place. Wither is radiating from every corner of the world, contaminating every bit of land. Only the Wither Doctor is capable of pushing back the sickening effects those contaminated lands have on your body.
 ***
 #Contamination    
 You will notice that if you venture out too far, you will suddenly get an awful amount of annoying potion effects once you cross a certain border. That is the wasteland. Any player entering will get all of the following effects:
