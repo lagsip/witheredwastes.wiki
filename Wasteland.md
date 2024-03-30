@@ -9,7 +9,7 @@ You will notice that if you venture out too far, you will suddenly get an awful 
 * Slowness
 * Hunger
 * Weakness
-* Wither
+* Wither  
 In the beginning, the only safezone will be a 1024x1024 block square centered on (0,0). This can be changed in the settings as instructed below.
 ***
 #Wither Power    
