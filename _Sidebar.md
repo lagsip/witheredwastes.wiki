@@ -1,9 +1,9 @@
 <ul>
-  <li>[Wasteland](https://github.com/lagsip/witheredwastes/wiki/Wasteland)</li>
-  <li>[Enhanced Mobs](https://github.com/lagsip/witheredwastes/wiki/Enhanced-Mobs)</li>
-  <li>[The Contribution System](https://github.com/lagsip/witheredwastes/wiki/Contribution-System)</li>
-  <li>[Respawn Delay](https://github.com/lagsip/witheredwastes/wiki/Respawn-Delay)</li>
-  <li>[The Progression System](https://github.com/lagsip/witheredwastes/wiki/Progression-System)
+  <li><a href="https://github.com/lagsip/witheredwastes/wiki/Wasteland">Wasteland</a></li>
+  <li><a href="[url](https://github.com/lagsip/witheredwastes/wiki/Enhanced-Mobs)">Enhanced Mobs</a></li>
+  <li><a href="https://github.com/lagsip/witheredwastes/wiki/Contribution-System">Contribution System</a></li>
+  <li><a href="https://github.com/lagsip/witheredwastes/wiki/Respawn-Delay">Respawn Delay</a></li>
+  <li><a href="https://github.com/lagsip/witheredwastes/wiki/Progression-System">Progression System</a>
     <ul>
       <li>[XP](https://github.com/lagsip/witheredwastes/wiki/Progression-System/XP)</li>
       <li>[Strength](https://github.com/lagsip/witheredwastes/wiki/Progression-System/Strength)</li>
