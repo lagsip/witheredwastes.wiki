@@ -1,6 +1,6 @@
 *##The Contribution System*
 ***
-In a harsh world, contaminated, with mobs getting increasingly dangerous, your friends' help becomes indispensable. Strengthening those bonds will make you stronger in turn
+> In a harsh world, contaminated, with mobs getting increasingly dangerous, your friends' help becomes indispensable. Strengthening those bonds will make you stronger in turn.
 ***
 #Contribution Cycles  
 It is differentiated between two types of cycles:
