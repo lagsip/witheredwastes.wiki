@@ -51,15 +51,15 @@ As the console mentioned, once you sleep through a night then, the level-up will
 #Gaining Stats<br>
 Once you have some free stat points, you can start assigning them. To do so, simply click on the Menu Option in the console and you will be prompted a new selection menu from which to choose the stat you wish to assign your points to. There are a total of 9 stats to choose from:
 <a>
- <li>Strength</li>
- <li>Agility</li>
- <li>Dexterity</li>
- <li>Vitality</li>
- <li>Charisma</li>
- <li>Magic</li>
- <li>Foresight</li>
- <li>Intelligence</li>
- <li>Wisdom</li>
+ <li>(Strength)[https://github.com/lagsip/witheredwastes/wiki/Strength]</li>
+ <li>(Agility)[https://github.com/lagsip/witheredwastes/wiki/Agility]</li>
+ <li>(Dexterity)[https://github.com/lagsip/witheredwastes/wiki/Dexterity]</li>
+ <li>(Vitality)[https://github.com/lagsip/witheredwastes/wiki/Vitality]</li>
+ <li>(Charisma)[https://github.com/lagsip/witheredwastes/wiki/Charisma]</li>
+ <li>(Magic)[https://github.com/lagsip/witheredwastes/wiki/Magic]</li>
+ <li>(Foresight)[https://github.com/lagsip/witheredwastes/wiki/Foresight]</li>
+ <li>(Intelligence)[https://github.com/lagsip/witheredwastes/wiki/Intelligence]</li>
+ <li>(Wisdom)[https://github.com/lagsip/witheredwastes/wiki/Wisdom]</li>
 <a/><br>
 After clicking on the desired stat a new window will open. Selecting the amount of points works as follows:  
 <ol>
