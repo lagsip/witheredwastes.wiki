@@ -69,5 +69,5 @@ This multiplier is a positive, dynamic multiplier that will be multiplied with t
 <br><br>
 Cooldown Multiplier:<br>
 This multiplier is a negative, dynamic multiplier reducing the amount of XP gained. It is applied last. What it is, is a percentage ranging from 0% to 100% based on how much XP you gained recently in order to prevent extensive XP farming.<br>
-For every <b>Base XP with Global Multiplier<b> (so before the Class Multiplier is applied) you gain, the cooldown will be reduced by 1%, and every tick it will increased by 0.1% until hitting 100% again.
+For every <b>Base XP with Global Multiplier</b> (so before the Class Multiplier is applied) you gain, the cooldown will be reduced by 1%, and every tick it will increased by 0.1% until hitting 100% again.
 
